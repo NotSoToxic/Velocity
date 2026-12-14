@@ -1,0 +1,26 @@
+{
+  "name": "VELOCITY Street Racing",
+  "short_name": "VELOCITY",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#080A0F",
+  "theme_color": "#080A0F",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "./icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "./mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
